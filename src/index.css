@@ -1,0 +1,59 @@
+@import "tailwindcss";
+@keyframes in-n-out {
+    0%,
+    75% {
+        scale: 100%;
+    }
+    100% {
+        scale: 85%;
+    }
+}
+
+.animate-in-n-out {
+    animation: in-n-out 3s ease-in-out forwards;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+.scrollbar-custom::-webkit-scrollbar {
+    width: 5px;
+}
+
+.scrollbar-custom::-webkit-scrollbar-track {
+    background: #004000;
+    border-radius: 8px;
+}
+
+.scrollbar-custom::-webkit-scrollbar-thumb {
+    background-color: #99CF16;
+    border-radius: 8px;
+    border: 1px solid transparent;
+    background-clip: content-box;
+}
+
+.scrollbar-custom {
+    scrollbar-width: thin;
+    scrollbar-color: #99CF16 #004000;
+}
+
+
+.hide-scrollbar::-webkit-scrollbar {
+    width: 0px;
+    background: transparent;
+  }
+  .hide-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  @keyframes float {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0); }
+}
+
+.floating {
+  animation: float 5s ease-in infinite;
+}

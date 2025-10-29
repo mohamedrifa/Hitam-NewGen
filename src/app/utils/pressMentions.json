@@ -1,0 +1,201 @@
+[{
+        "id": 1,
+        "title": "Future of Work",
+        "description": "Majority of people will work in jobs that don't exist today.",
+        "author": "Johanna Murray",
+        "role": "Verified writer",
+        "date": "02 May",
+        "image": "https://ik.imagekit.io/iufkpclvp/HItam%20Newgen/Overlay.png?updatedAt=1752917379668",
+        "avatar": "https://i.pravatar.cc/40?img=1"
+    },
+    {
+        "id": 2,
+        "title": "AI in Education",
+        "description": "How artificial intelligence is changing the way we learn.",
+        "author": "Daniela Ruiz",
+        "role": "Tech Journalist",
+        "date": "10 Apr",
+        "image": "https://ik.imagekit.io/iufkpclvp/HItam%20Newgen/Overlay.png?updatedAt=1752917379668",
+        "avatar": "https://i.pravatar.cc/40?img=2"
+    },
+    {
+        "id": 3,
+        "title": "Green Energy Future",
+        "description": "Clean and sustainable sources are powering tomorrow’s cities.",
+        "author": "Sahil Kapoor",
+        "role": "Environmental Analyst",
+        "date": "15 Mar",
+        "image": "https://ik.imagekit.io/iufkpclvp/HItam%20Newgen/Overlay.png?updatedAt=1752917379668",
+        "avatar": "https://i.pravatar.cc/40?img=3"
+    },
+    {
+        "id": 4,
+        "title": "UX Trends 2025",
+        "description": "User-centered design principles to rule the next decade.",
+        "author": "Maria Tan",
+        "role": "Design Strategist",
+        "date": "29 Feb",
+        "image": "https://ik.imagekit.io/iufkpclvp/HItam%20Newgen/Overlay.png?updatedAt=1752917379668",
+        "avatar": "https://i.pravatar.cc/40?img=4"
+    },
+    {
+        "id": 5,
+        "title": "Healthcare Evolution",
+        "description": "Wearables and apps revolutionize patient care.",
+        "author": "Dr. Alex Stone",
+        "role": "Health Tech Writer",
+        "date": "11 Feb",
+        "image": "https://ik.imagekit.io/iufkpclvp/HItam%20Newgen/Overlay.png?updatedAt=1752917379668",
+        "avatar": "https://i.pravatar.cc/40?img=5"
+    },
+    {
+        "id": 6,
+        "title": "Remote Work Culture",
+        "description": "The hybrid model is here to stay.",
+        "author": "Nina Patel",
+        "role": "Workplace Researcher",
+        "date": "05 Jan",
+        "image": "https://ik.imagekit.io/iufkpclvp/HItam%20Newgen/Overlay.png?updatedAt=1752917379668",
+        "avatar": "https://i.pravatar.cc/40?img=6"
+    },
+    {
+        "id": 7,
+        "title": "Climate Startups Rise",
+        "description": "Entrepreneurs are tackling climate change one solution at a time.",
+        "author": "Liam Chen",
+        "role": "Startup Columnist",
+        "date": "21 Dec",
+        "image": "https://ik.imagekit.io/iufkpclvp/HItam%20Newgen/Overlay.png?updatedAt=1752917379668",
+        "avatar": "https://i.pravatar.cc/40?img=7"
+    },
+    {
+        "id": 8,
+        "title": "Tech for Good",
+        "description": "How technology is solving real human problems.",
+        "author": "Elena Gomez",
+        "role": "Innovation Reporter",
+        "date": "07 Nov",
+        "image": "https://ik.imagekit.io/iufkpclvp/HItam%20Newgen/Overlay.png?updatedAt=1752917379668",
+        "avatar": "https://i.pravatar.cc/40?img=8"
+    },
+    {
+        "id": 9,
+        "title": "Digital Wellbeing",
+        "description": "Tools and tips for maintaining mental health online.",
+        "author": "Paul Mensah",
+        "role": "Digital Ethicist",
+        "date": "25 Oct",
+        "image": "https://ik.imagekit.io/iufkpclvp/HItam%20Newgen/Overlay.png?updatedAt=1752917379668",
+        "avatar": "https://i.pravatar.cc/40?img=9"
+    },
+    {
+        "id": 10,
+        "title": "Designing for Inclusion",
+        "description": "Making interfaces accessible for everyone.",
+        "author": "Yuki Matsuda",
+        "role": "Accessibility Expert",
+        "date": "13 Sep",
+        "image": "https://ik.imagekit.io/iufkpclvp/HItam%20Newgen/Overlay.png?updatedAt=1752917379668",
+        "avatar": "https://i.pravatar.cc/40?img=10"
+    },
+    {
+        "id": 11,
+        "title": "Metaverse Realities",
+        "description": "Virtual spaces beyond games and entertainment.",
+        "author": "Karan Shah",
+        "role": "Tech Researcher",
+        "date": "30 Aug",
+        "image": "https://ik.imagekit.io/iufkpclvp/HItam%20Newgen/Overlay.png?updatedAt=1752917379668",
+        "avatar": "https://i.pravatar.cc/40?img=11"
+    },
+    {
+        "id": 12,
+        "title": "Blockchain Beyond Crypto",
+        "description": "Smart contracts and secure systems in everyday life.",
+        "author": "Olivia Knight",
+        "role": "Blockchain Analyst",
+        "date": "18 Jul",
+        "image": "https://ik.imagekit.io/iufkpclvp/HItam%20Newgen/Overlay.png?updatedAt=1752917379668",
+        "avatar": "https://i.pravatar.cc/40?img=12"
+    },
+    {
+        "id": 13,
+        "title": "Smart Cities Blueprint",
+        "description": "IoT and data powering modern infrastructure.",
+        "author": "Mehul Jain",
+        "role": "Urban Tech Writer",
+        "date": "05 Jul",
+        "image": "https://ik.imagekit.io/iufkpclvp/HItam%20Newgen/Overlay.png?updatedAt=1752917379668",
+        "avatar": "https://i.pravatar.cc/40?img=13"
+    },
+    {
+        "id": 14,
+        "title": "Next Gen Interfaces",
+        "description": "Voice, motion, and brain-computer UX evolution.",
+        "author": "Sophia Liu",
+        "role": "Interaction Designer",
+        "date": "20 Jun",
+        "image": "https://ik.imagekit.io/iufkpclvp/HItam%20Newgen/Overlay.png?updatedAt=1752917379668",
+        "avatar": "https://i.pravatar.cc/40?img=14"
+    },
+    {
+        "id": 15,
+        "title": "Quantum Computing 101",
+        "description": "What the quantum race means for developers.",
+        "author": "Jonas Meyer",
+        "role": "Tech Educator",
+        "date": "08 Jun",
+        "image": "https://ik.imagekit.io/iufkpclvp/HItam%20Newgen/Overlay.png?updatedAt=1752917379668",
+        "avatar": "https://i.pravatar.cc/40?img=15"
+    },
+    {
+        "id": 16,
+        "title": "Agile Product Strategy",
+        "description": "Scaling innovation with iterative frameworks.",
+        "author": "Ayesha Noor",
+        "role": "Product Coach",
+        "date": "22 May",
+        "image": "https://ik.imagekit.io/iufkpclvp/HItam%20Newgen/Overlay.png?updatedAt=1752917379668",
+        "avatar": "https://i.pravatar.cc/40?img=16"
+    },
+    {
+        "id": 17,
+        "title": "Cybersecurity Today",
+        "description": "How to stay protected in a connected world.",
+        "author": "Dmitri Volkov",
+        "role": "Security Specialist",
+        "date": "09 May",
+        "image": "https://ik.imagekit.io/iufkpclvp/HItam%20Newgen/Overlay.png?updatedAt=1752917379668",
+        "avatar": "https://i.pravatar.cc/40?img=17"
+    },
+    {
+        "id": 18,
+        "title": "Voice Tech Revolution",
+        "description": "The rise of voice assistants and interfaces.",
+        "author": "Neha Srinivasan",
+        "role": "Voice UX Expert",
+        "date": "27 Apr",
+        "image": "https://ik.imagekit.io/iufkpclvp/HItam%20Newgen/Overlay.png?updatedAt=1752917379668",
+        "avatar": "https://i.pravatar.cc/40?img=18"
+    },
+    {
+        "id": 19,
+        "title": "Ethical AI Design",
+        "description": "Building algorithms that respect human values.",
+        "author": "Mohammed Aziz",
+        "role": "AI Policy Analyst",
+        "date": "13 Apr",
+        "image": "https://ik.imagekit.io/iufkpclvp/HItam%20Newgen/Overlay.png?updatedAt=1752917379668",
+        "avatar": "https://i.pravatar.cc/40?img=19"
+    },
+    {
+        "id": 20,
+        "title": "Startup Culture Shift",
+        "description": "Post-pandemic priorities for new founders.",
+        "author": "Grace Kim",
+        "role": "Startup Coach",
+        "date": "01 Apr",
+        "image": "https://ik.imagekit.io/iufkpclvp/HItam%20Newgen/Overlay.png?updatedAt=1752917379668",
+        "avatar": "https://i.pravatar.cc/40?img=20"
+    }
+]

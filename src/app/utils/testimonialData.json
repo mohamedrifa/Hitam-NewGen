@@ -1,0 +1,126 @@
+[{
+        "key": "verticals/hitam-vidhya",
+        "testimonial": {
+            "image": "/slide-bg/Vidhya.jpg",
+            "text": "Before joining Hitam Vidhya, I struggled with confidence in coding. Today, I've built my own mobile app and landed an internship. Thank you, team!",
+            "author": "B. Aravindh, Final Year Student, Namakkal"
+        },
+        "stats": [
+            "100+ Partner Colleges",
+            "30+ Job-Oriented Courses",
+            
+            "Real-World Projects & Internship Support",
+            "Industry-Relevant, Outcome-Focused Curriculum"
+        ]
+    },
+    {
+        "key": "verticals/hitam-astropath",
+        "testimonial": {
+            "image": "/slide-bg/Astropath.jpg",
+            "text": "Astropath helped me find clarity in my life through accurate astrology sessions and powerful yantras. I feel more grounded and focused now.",
+            "author": "Anjali R., Entrepreneur, Chennai"
+        },
+        "stats": [
+            "5,000+ Consultations",
+            "250+ Custom Yantras Delivered",
+            "200+ Ko Dhanam Rituals Facilitated",
+            "95% Client Satisfaction"
+        ]
+    },
+    {
+        "key": "verticals/hitam-astropeeth",
+        "testimonial": {
+            "image": "/slide-bg/Astropeeth.jpg",
+            "text": "The Vedic astrology course gave me deep knowledge and confidence. I’ve now started offering consultations professionally.",
+            "author": "Sneha G., Certified Jyotish Student"
+        },
+        "stats": [
+            "8 Online Certification Programs",
+            "1000+ Active Students",
+            "15+ Gurus from Traditional Lineages",
+            "95% Course Completion Rate"
+        ]
+    },
+    {
+        "key": "verticals/hitam-edgelabs",
+        "testimonial": {
+            "image": "/slide-bg/Edgelabs.png",
+            "text": "EdgeLabs built us a custom CRM that transformed our lead tracking. Their team is brilliant and fast.",
+            "author": "Anjali R., Operations Head, Startup"
+        },
+        "stats": [
+            "5+ SaaS Products Delivered",
+            "10+ Clients Served",
+            "98% Project Delivery On-Time",
+            "Custom Tools for 10+ Industries"
+        ]
+    },
+    {
+        "key": "verticals/hitam-digital",
+        "testimonial": {
+            "image": "/slide-bg/Digital.jpg",
+            "text": "From SEO to branding, Hitam Digital helped our brand grow 300% in online visibility. Absolute game changers!",
+            "author": "Meera T., Founder, D2C Skincare Brand"
+        },
+        "stats": [
+            "360° Digital Marketing Under One Roof",
+            
+            "Full-stack Digital Services",
+            "50+ Growth-Focused Brands Empowered"
+        ]
+    },
+    {
+        "key": "verticals/hitam-eco-bliss",
+        "testimonial": {
+            "image": "/slide-bg/Ecobliss.jpg",
+            "text": "I’ve switched entirely to Eco Bliss for my skincare. It’s clean, Ayurvedic, and so effective.",
+            "author": "Aparna S., Conscious Consumer, Pune"
+        },
+        "stats": [
+            "200+ Ayurvedic & Wellness Products Successfully Launched",
+            "Pure & Potent – Made with 100% Organic, Plant-Based Ingredients",
+            "Certified Ayurvedic Formulations"
+        ]
+    },
+    {
+        "key": "verticals/hitam-fabulous",
+        "testimonial": {
+            "image": "/slide-bg/Fabulous.jpg",
+            "text": "Their banana fiber fabric is not just eco-friendly, it’s luxurious. Love the mission and the product!",
+            "author": "Lakshmi J., Fashion Designer"
+        },
+        "stats": [
+            "Natural & Biodegradable Textiles",
+            "Eco-Friendly Handbags, Apparel & Accessories",
+            "Marketed Across B2B, B2C & Global Export Channels"
+        
+        ]
+    },
+    {
+        "key": "verticals/hitam-connects",
+        "testimonial": {
+            "image": "/slide-bg/Connects.jpg",
+            "text": "Hitam Connects was the missing piece. Their incubation helped me launch with legal, digital, and astrological guidance.",
+            "author": "Nikhil S., Founder, AstroStart"
+        },
+        "stats": [
+            "50+ Startups Incubated",
+            "Complete Business Setup from Idea to Execution",
+            "Unique Fusion of Astrology, Strategy, Finance & Technology",
+            "90% of Founders Achieve First-Year Milestones"
+        ]
+    },
+    {
+        "key": "verticals/hitam-nidhisaar-ai",
+        "testimonial": {
+            "image": "/slide-bg/Nidhisaar.jpg",
+            "text": "Our finance department now runs on AI. Nidhisaar’s dashboards are precise and save us hours every week.",
+            "author": "Rajeev M., CFO, Mid-size Enterprise"
+        },
+        "stats": [
+            "Finance Automation",
+            "Live Dashboards Delivering Instant Financial Clarity",
+            "98%+ Accuracy in OCR-Based Invoice Processing"
+        ]
+    }
+]
